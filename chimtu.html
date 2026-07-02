@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .main {
+            background-color: green;
+            height: 1000px;
+        }
+        #inside {
+            margin-left: 500px;
+        }
+        button {
+            margin-top: 300px;
+            background-color: red;
+            width: 100px;
+            height: 35px;
+            border-radius: 10px;
+            cursor: pointer;
+        }
+        .image-container {
+            margin-top: 20px;
+        }
+        .arrow-img {
+            display: none;
+            width: 100px;
+            height: 100px;
+        }
+        img {
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="main">
+        <div id="inside">
+            <button style="background-color: yellow;" onclick="showArrow('leftimage')">left</button>
+            <button onclick="showArrow('rightimage')">right</button>
+            <button style="background-color: blue;" onclick="showArrow('upimage')">up</button>
+
+            <div class="image-container">
+                <img id="leftimage" class="arrow-img" src="https://media.lordicon.com/icons/wired/lineal/2753-arrow-big-left.svg" alt="Left Arrow">
+                <img id="rightimage" class="arrow-img" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQitrGpY8IduUKxmUwAJQ8MMlHbJ22oTX_dpT2lKfBlOg&s=10" alt="Right Arrow">
+                <img id="upimage" class="arrow-img" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTacKFqGEKHYM7n6Y6TkV8LPsdrAT3ilPU-CfY9rvLfMg&s=10" alt="Up Arrow">
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function showArrow(imageId) {
+            document.getElementById('leftimage').style.display = 'none';
+            document.getElementById('rightimage').style.display = 'none';
+            document.getElementById('upimage').style.display = 'none';
+            document.getElementById(imageId).style.display = 'block';
+        }
+    </script>
+</body>
+</html>
